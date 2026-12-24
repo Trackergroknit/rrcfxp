@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "claims": {
+    "primary_test_observations": 258195,
+    "xgboost_log_loss": 1.008308,
+    "xgboost_rank_ic": 0.162295,
+    "taker_trades": 586,
+    "maker_stress_cases": 90,
+    "maker_positive_cases": 10,
+    "minimum_quote_coverage": 0.989514
+  },
+  "notebooks": {
+    "notebooks": 3,
+    "executed_code_cells": 14,
+    "error_outputs": 0
+  },
+  "documents": {
+    "pdf_pages": {
+      "capstone_report.pdf": 39,
+      "executive_summary.pdf": 2
+    }
+  },
+  "markdown": {
+    "local_links_checked": 47
+  }
+}

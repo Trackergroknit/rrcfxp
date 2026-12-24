@@ -1,0 +1,24 @@
+{
+  "primary_test_observations": 258195,
+  "best_test_log_loss_model": "xgboost",
+  "best_test_log_loss": 1.0083080024804094,
+  "best_test_rank_ic_model": "xgboost",
+  "best_test_rank_ic": 0.1622950558281752,
+  "xgboost_taker_100ms_zero_fee_mean_pnl_bps": 0.2146265329644228,
+  "xgboost_taker_100ms_zero_fee_trades": 586,
+  "market_maker_base": [
+    {
+      "policy": "alpha_inventory",
+      "final_pnl_quote": -1718.148184999989,
+      "rms_inventory": 2.3857727947169445,
+      "fills": 46180.0
+    },
+    {
+      "policy": "symmetric_baseline",
+      "final_pnl_quote": -1882.248319999986,
+      "rms_inventory": 3.165316441364888,
+      "fills": 49153.0
+    }
+  ],
+  "interpretation_guardrail": "Historical simulation under explicit top-of-book, latency, fee, and queue assumptions; not live performance."
+}

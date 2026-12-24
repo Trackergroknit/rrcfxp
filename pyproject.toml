@@ -1,0 +1,64 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "order-flow-to-execution"
+version = "1.0.0"
+description = "Leakage-safe market-microstructure research from predictive order-flow signals to execution-aware strategies."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{ name = "Sajeev Jayaparagasam" }]
+keywords = [
+  "quantitative-research",
+  "quantitative-trading",
+  "market-microstructure",
+  "machine-learning",
+  "limit-order-book",
+]
+dependencies = [
+  "joblib>=1.4,<2",
+  "matplotlib>=3.9,<4",
+  "nbformat>=5.10,<6",
+  "numpy>=2.0,<3",
+  "pandas>=2.2,<4",
+  "pyarrow>=18,<26",
+  "pypdf>=6,<7",
+  "PyYAML>=6,<7",
+  "reportlab>=4.4,<5",
+  "scikit-learn>=1.5,<2",
+  "scipy>=1.14,<2",
+  "seaborn>=0.13,<1",
+  "torch>=2.5,<3",
+  "xgboost>=2.1,<4",
+]
+
+[project.urls]
+Repository = "https://github.com/sajeev1003/Order-Flow-To-Execution"
+Documentation = "https://github.com/sajeev1003/Order-Flow-To-Execution#readme"
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10", "pytest-cov>=6,<8"]
+
+[project.scripts]
+oflow = "oflow.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+addopts = "-q --strict-markers"
+testpaths = ["tests"]
+
+[tool.coverage.run]
+branch = true
+source = ["oflow"]
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = true

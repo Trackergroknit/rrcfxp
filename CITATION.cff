@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this research software, please cite it as below."
+type: software
+title: "From Order Flow to Execution"
+abstract: "A leakage-safe empirical study of short-horizon order-flow prediction, liquidity taking, and inventory-aware market making."
+authors:
+  - family-names: "Jayaparagasam"
+    given-names: "Sajeev"
+version: 1.0.0
+date-released: 2026-09-03
+license: MIT
+repository-code: "https://github.com/sajeev1003/Order-Flow-To-Execution"
+keywords:
+  - quantitative research
+  - market microstructure
+  - machine learning
+  - market making

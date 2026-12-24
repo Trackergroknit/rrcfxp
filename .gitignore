@@ -1,0 +1,39 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# Raw and derived datasets are reproducible and intentionally excluded.
+artifacts/
+data/raw/
+data/processed/
+data/execution/
+data/trades/
+models/*.joblib
+models/*.pt
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Notebook and editor state
+.ipynb_checkpoints/
+.idea/
+.vscode/
+
+# Presentation exports are retained locally for a later release.
+presentation/capstone_presentation.pdf
+presentation/capstone_presentation.pptx
+presentation/*.inspect.ndjson
+
+# Operating systems
+.DS_Store
+Thumbs.db
+
+# Local experiment scratch
+tmp/
+*.log

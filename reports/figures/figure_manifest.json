@@ -1,0 +1,16 @@
+{
+  "research_architecture.png": "research_architecture.png",
+  "label_distribution.png": "label_distribution.png",
+  "forecast_scorecard.png": "forecast_scorecard.png",
+  "cross_asset_transfer.png": "cross_asset_transfer.png",
+  "feature_importance.png": "feature_importance.png",
+  "feature_ablations.png": "feature_ablations.png",
+  "signal_decay.png": "signal_decay.png",
+  "reliability_diagram.png": "reliability_diagram.png",
+  "confusion_matrices.png": "confusion_matrices.png",
+  "taker_cost_latency_heatmap.png": "taker_cost_latency_heatmap.png",
+  "taker_latency_frontier.png": "taker_latency_frontier.png",
+  "market_maker_equity_inventory.png": "market_maker_equity_inventory.png",
+  "market_maker_sensitivity.png": "market_maker_sensitivity.png",
+  "inventory_policy_comparison.png": "inventory_policy_comparison.png"
+}

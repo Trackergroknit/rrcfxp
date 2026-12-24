@@ -1,0 +1,49 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+project:
+  title: "From Order Flow to Execution"
+  author: "Sajeev Jayaparagasam"
+  seed: 20260117
+
+data:
+  venue: "Binance USD-M Futures"
+  primary_symbol: "BNBUSDT"
+  transfer_symbol: "SOLUSDT"
+  train_dates: ["2024-01-02", "2024-01-03", "2024-01-04", "2024-01-05", "2024-01-06"]
+  validation_dates: ["2024-01-07", "2024-01-08"]
+  test_dates: ["2024-01-09", "2024-01-10", "2024-01-11"]
+  feature_grid_ms: 1000
+  execution_grid_ms: 100
+  kinds: ["bookTicker", "aggTrades", "bookDepth"]
+
+features:
+  horizon_seconds: 5
+  sequence_length: 30
+  rolling_windows_seconds: [5, 20, 60, 300]
+  flat_threshold_spreads: 0.5
+
+models:
+  max_train_rows: 450000
+  max_validation_rows: 150000
+  logistic_c: 0.25
+  xgb_estimators: 450
+  xgb_depth: 5
+  xgb_learning_rate: 0.04
+  tcn_epochs: 8
+  tcn_batch_size: 1024
+  tcn_channels: 32
+  tcn_dropout: 0.12
+  patience: 2
+
+strategies:
+  decision_interval_seconds: 5
+  position_horizon_seconds: 5
+  signal_buffer_bps: 0.15
+  taker_fee_bps: [0.0, 1.0, 2.0, 5.0]
+  maker_fee_bps: [-1.0, 0.0, 1.0]
+  latency_ms: [0, 100, 250, 500, 1000]
+  queue_fraction: [0.0, 0.5, 1.0]
+  order_quantity: 1.0
+  max_inventory: 5.0
+  inventory_penalty_bps: 0.35
+  quote_interval_seconds: 5
+  terminal_taker_fee_bps: 5.0
